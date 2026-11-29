@@ -1,4 +1,15 @@
 $
+INFINITE-PROFILE.zip
+│
+├── index.html
+├── style.css
+├── script.js
+├── profile-avatar.svg
+├── audio-visualizer.svg
+├── waveform.svg
+├── background.svg
+└── README.md
+$
 https://github.com/mdimrankhanalpha/Alpha-Khan/blob/main/Post/7uu6yyyy66uuyt56y6.jpg
 $
 https://github.com/mdimrankhanalpha/Alpha-Khan/blob/main/Post/VID_20261128_153121_204.mp4
